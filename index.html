@@ -150,7 +150,7 @@ body::before{
 
     border:1px solid rgba(255,255,255,.85);
 
-    padding:18px 20px;
+    padding:2px;
 
     border-radius:14px;
 
@@ -242,6 +242,36 @@ body::before{
     font-size:1.06rem;
     letter-spacing:.2px;
 }
+
+/* SLOGAN */
+.slogan-wrapper{
+    position:relative;
+    margin-top:34px;
+    margin-bottom:28px;
+}
+
+.slogan-wrapper::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+    radial-gradient(circle,
+    rgba(201,164,76,.16),
+    transparent 70%);
+    filter:blur(25px);
+}
+
+.slogan-img{
+    width:100%;
+    max-width:400px;
+    display:block;
+    margin:auto;
+    position:relative;
+    z-index:2;
+}
+
+
+
 
 /* IMAGEN VACAS */
 .cows-wrapper{
@@ -395,7 +425,7 @@ body::before{
     }
 
     .logo{
-        width:88%;
+        width:100%;
     }
 
     .slogan{
@@ -404,7 +434,7 @@ body::before{
     }
 
     .link-card{
-        padding:16px;
+        padding:0px;
     }
 
     .link-card span{
@@ -432,9 +462,15 @@ body::before{
          class="logo"
          alt="Ferias Rauch">
 
-    <!-- SLOGAN -->
-    <div class="slogan">
-        EXPERIENCIA, SOLIDEZ Y PUNTUALIDAD
+
+
+     <!-- SLOGAN -->
+    <div class="slogan-wrapper">
+
+        <img src="images/slogan.png"
+             alt="Vacas Angus"
+             class="slogan-img">
+
     </div>
 
     <!-- BOTONES -->
@@ -448,7 +484,7 @@ body::before{
                 <i class="fab fa-whatsapp"></i>
             </div>
 
-            <span>Enviar Mensaje / Oficina CABA</span>
+            <span>Oficina CABA</span>
         </a>
 
         <a href="https://api.whatsapp.com/send/?phone=5492494323231&text=Hola%2C+me+comunico+del+cartel+QR++quiero+m%C3%A1s+informaci%C3%B3n.+Gracias&type=phone_number&app_absent=0"
@@ -459,7 +495,7 @@ body::before{
                 <i class="fab fa-whatsapp"></i>
             </div>
 
-            <span>Enviar Mensaje / Casa Central</span>
+            <span>Casa Central</span>
         </a>
 
         <a href="https://api.whatsapp.com/send?phone=5491166219340&text=Hola,%20me%20comunico%20del%20cartel%20QR%20%20quiero%20hablar%20con%20Pablo%20San%20Cristobal.%20Gracias"
@@ -470,7 +506,7 @@ body::before{
                 <i class="fab fa-whatsapp"></i>
             </div>
 
-            <span>Enviar Mensaje / Pablo San Cristobal</span>
+            <span>Pablo San Cristobal</span>
         </a>
 
         <a href="https://feriasrauch.com.ar/"
@@ -481,7 +517,7 @@ body::before{
                 <i class="fas fa-globe"></i>
             </div>
 
-            <span>Visitar Sitio Web Oficial</span>
+            <span>Visitar Web Oficial</span>
         </a>
 
     </div>
